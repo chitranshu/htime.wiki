@@ -1,4 +1,3 @@
-# htime
 Converts human readable duration to GoLang time.Duration
 
 ## Usage
